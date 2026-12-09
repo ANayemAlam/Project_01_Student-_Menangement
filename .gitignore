@@ -2,3 +2,4 @@
 /.idea/
 /.venv/
 *.pyc
+psycopg2-binary
